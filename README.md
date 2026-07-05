@@ -1,17 +1,19 @@
-# StudyGraph AI
+# 🧠 StudyGraph AI
 
 An AI-powered personalized learning assistant that transforms PDFs into structured learning paths.
 
-## Features
-- PDF Question Answering (RAG)
-- Topic Extraction
-- Knowledge Graph Generation
-- Study Roadmap Generation
-- Prerequisite Analysis
-- Difficulty Estimation
-- Semester Planning
+## ✨ Features
 
-## Tech Stack
+- 📄 PDF Question Answering (RAG)
+- 🧠 Topic Extraction
+- 🌐 Knowledge Graph Generation
+- 🗺️ Study Roadmap Generation
+- 🔗 Prerequisite Analysis
+- 📊 Difficulty Estimation
+- 📅 Semester Planning
+
+## 🛠️ Tech Stack
+
 - Python
 - Streamlit
 - Sentence Transformers
@@ -19,24 +21,36 @@ An AI-powered personalized learning assistant that transforms PDFs into structur
 - Google Gemini API
 - NetworkX
 - PyVis
+- NLP
 
-## Project Architecture
+## 🏗️ Architecture
 
+```text
 PDF
 ↓
 Embeddings
 ↓
-Vector Database
+FAISS Vector Database
+↓
+Topic Extraction
 ↓
 Knowledge Graph
 ↓
 Roadmap Generation
 ↓
-Study Planning
+Semester Planning
+```
 
-## Run Locally
+## 🚀 Run Locally
 
 ```bash
 pip install -r requirements.txt
 python -m streamlit run app.py
 ```
+
+## 🎯 Future Improvements
+
+- Progress Tracker
+- Multi-PDF Support
+- Research Paper Mode
+- AI Mentor System
